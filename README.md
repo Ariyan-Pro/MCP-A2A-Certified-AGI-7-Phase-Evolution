@@ -34,7 +34,7 @@ This capstone notebook is the direct deliverable of the **Google × Kaggle 5-Day
 
 ## 🎯 What Is This?
 
-This Kaggle notebook implements a multi-phase agentic RAG workflow in a single notebook. It demonstrates a full **7-phase workflow** — from basic Retrieval-Augmented Generation to Superintelligence-class autonomous orchestration — with mathematically recorded performance and production-ready Vertex AI deployment.
+This Kaggle notebook implements a multi-phase agentic RAG workflow in a single notebook. It demonstrates a full **7-phase workflow** — from basic retrieval-augmented generation to multi-agent orchestration, with recorded notebook-run metrics and Vertex AI deployment notes.
 
 > Built as a capstone for the Google/Kaggle 5-Day AI Agents Intensive. Every phase is runnable, every result is reproducible, every claim is measured.
 
@@ -305,7 +305,7 @@ for at in autotexts:
     at.set_fontweight('bold')
     at.set_fontsize(10)
 
-ax1.set_title('19/19 Agentic Features\nby Category (100% Coverage)',
+ax1.set_title('19/19 Agentic Features\nby Category (checklist coverage)',
               color='#c9d1d9', fontsize=12, pad=15)
 ax1.text(0, 0, '19/19\n100%', ha='center', va='center',
          color='#ffd700', fontsize=14, fontweight='bold')
@@ -599,7 +599,7 @@ The **Google/Kaggle 5-Day AI Agents Intensive** is a structured program covering
 
 <div align="center">
 
-**"The world's first complete agentic RAG workflow system in a single Kaggle notebook."**
+**A multi-phase agentic RAG workflow implemented in a single Kaggle notebook.**
 
 *96.117% (project-defined) Recorded · 19/19 Features · MCP + A2A · Vertex AI notes*
 
