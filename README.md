@@ -583,7 +583,7 @@ The **Google/Kaggle 5-Day AI Agents Intensive** is a structured program covering
 
 ## 📄 License
 
-[MIT](LICENSE) © 2025–2026 [Ariyan Pro](https://github.com/Ariyan-Pro)
+[MIT](LICENSE) © 2025–2026 [Ariyan Nadeem](https://github.com/Ariyan-Pro)
 
 ---
 
